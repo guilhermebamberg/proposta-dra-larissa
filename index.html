@@ -68,7 +68,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;op
 .cur{position:fixed;top:0;left:0;width:36px;height:36px;margin:-18px 0 0 -18px;border:1px solid var(--g2);border-radius:50%;pointer-events:none;z-index:250;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .35s;opacity:0}
 .cur.on{opacity:1}
 .cur.big{width:74px;height:74px;margin:-37px 0 0 -37px;background:rgba(205,161,91,.12)}
-@media (hover:none),(pointer:coarse){.cur{display:none}}
+.cur{display:none!important}
 
 /* ===== CAPA ===== */
 .hero{height:100svh;min-height:620px;overflow:hidden;background:radial-gradient(120% 80% at 50% 62%,#FFFFFF 0%,#FBF6EE 38%,#F1E6D3 78%,#E8DAC2 100%)}
